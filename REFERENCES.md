@@ -31,7 +31,7 @@
 | EVT-01 | mod-ev | Arcanes ×21 (arc:true = stepper) | `{ id: "jd_0",  nm: "Tempo",                  cost: 2,  arc: true` |
 | EVT-02 | mod-ev | Items via clans | `{ id: "jd_30", nm: "Sceau de Clan Doré",        cost: 15 },` |
 | EVT-03 | mod-ev | Fragments d'Archonte (1× chacun) | `{ id: "jd_35", nm: "Fragment d'Archonte Écarlate",  cost: 100 },` |
-| EVT-04 | mod-ev | Éphéméras | `{ id: "jd_38", nm: "Éphéméra Aspirus",              cost: 40  },` |
+| EVT-04 | mod-ev | Éphéméras | `{ id: "jd_38", nm: "Ephemera Aspirus",              cost: 40  },` |
 | EVT-05 | mod-ev | Récompenses Honoria / Décos | `{ id: "jd_41", nm: "Honoria Particule Volatile",    cost: 100 },` |
 | EVT-06 | mod-ev | Stalker | `{ id: "jd_43", nm: "Aspect Lacéra Mépris",          cost: 30  },` |
 | EVT-07 | mod-ev | Armes / Décos / Scènes | `{ id: "jd_55", nm: "Sceau Ventre de la Bête",       cost: 15  },` |
