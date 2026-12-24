@@ -869,14 +869,14 @@
 			};
 			const SEC = [
 				{ id: "ostron", nm: "Ostron", ou: "Cetus, sur Terre" },
-				{ id: "fortuna", nm: "Solaris United", ou: "Fortuna, sur Vénus" },
+				{ id: "fortuna", nm: "Union Solaris", ou: "Fortuna, sur Vénus" },
 				{ id: "deimos", nm: "Entrati", ou: "Necralisk, sur Deimos" },
 				{ id: "conclave", nm: "Teshin", ou: "Conclave et Essences d'Acier" },
 			];
 			// [SYN-01]
 			const SPE = [
 				{ id: "loid", nm: "Loid", ou: "Sanctum Anatomica" },
-				{ id: "arthur", nm: "Arthur, The Hex", ou: "Höllvania, 1999" },
+				{ id: "arthur", nm: "Arthur, L'Hexagone", ou: "Höllvania, 1999" },
 				{ id: "zariman", nm: "Les Irréductibles", ou: "Zariman" },
 				{ id: "fornax", nm: "Alliance de Fornax", ou: "Tau" },
 				{ id: "glaive", nm: "Glaive Pourfendeur", ou: "Perita" },
@@ -1038,7 +1038,7 @@
 				arthur: {
 					title: "Objets de Höllvania",
 					items: [
-						{ n: "Comic La Count.", pts: 750 },
+						{ n: "Comic La Countessa", pts: 750 },
 						{ n: "CD On-Lyne", pts: 750 },
 						{ n: "Pack 6 Bières", pts: 750 },
 						{ n: "Cristal Humeur", pts: 750 },
@@ -1053,7 +1053,7 @@
 					title: "Plumes du Néant",
 					items: [
 						{ n: "Plume du Néant - Duvet", pts: 500 },
-						{ n: "Plume du Néant - Vexile", pts: 1000 },
+						{ n: "Plume du Néant - Vexille", pts: 1000 },
 						{ n: "Plume du Néant - Huppe", pts: 2000 },
 						{ n: "Plume du Néant - Tectrice", pts: 2500 },
 						{ n: "Plume du Néant - Rémige", pts: 5000 },
@@ -1301,9 +1301,9 @@
 								cl: "stock",
 								cu: "Stock (Kahl)",
 								pts: [
-									{ n: "Eph. Brume de Guerre", c: 45 },
-									{ n: "Eph. Frag Cauchemar", c: 45 },
-									{ n: "Eph. Frag Malédiction", c: 45 },
+									{ k: "Eph__Brume_de_Guerre", n: "Ephemera Brume de Guerre", c: 45 },
+									{ k: "Eph__Frag_Cauchemar", n: "Ephemera Fragment Cauchemar", c: 45 },
+									{ k: "Eph__Frag_Mal_diction", n: "Ephemera Fragment Malédiction", c: 45 },
 									{ n: "Scène Forêt Brise-Voile", c: 45 },
 									{ n: "Scène Murex Brise-Voile", c: 45 },
 									{ n: "Scène Usine Brise-Voile", c: 45 },
@@ -1362,7 +1362,7 @@
 						[
 							{
 								id: "arcap_p",
-								nm: "ARCANES & CAPTURAS (Plasma)",
+								nm: "ARCANES & SCÈNES (Plasma)",
 								cl: "plasma",
 								cu: "Plasma Thrax Lua",
 								pts: [
@@ -1630,13 +1630,13 @@
 							},
 							{
 								id: "captura_dante",
-								nm: "CAPTURAS DANTE",
+								nm: "SCÈNES DANTE",
 								cl: "vaisseaux",
 								cu: "Vaisseaux Capillaires",
 								pts: [
-									{ n: "Captura Retraite de Dante", c: 100 },
-									{ n: "Captura Avatar Abandonné", c: 100 },
-									{ n: "Sanctum Simulacrum", c: 75 },
+									{ k: "Captura_Retraite_de_Dante", n: "Scène de la Retraite de Dante", c: 100 },
+									{ k: "Captura_Avatar_Abandonn_", n: "Scène de l'Avatar Abandonné", c: 100 },
+									{ k: "Sanctum_Simulacrum", n: "Simulacre Sanctum", c: 75 },
 								],
 							},
 						],
@@ -1803,17 +1803,17 @@
 									{ n: "Caisse Petite Carrée", c: 30 },
 									{ n: "Caisse Armoire", c: 30 },
 									{ n: "Synthétiseur", c: 30 },
-									{ k: "affiche", n: "Affiche Temple and the Rippers", c: 30 },
-									{ n: "Captura Place Solstice", c: 100 },
+									{ k: "affiche", n: "Affiche de la tournée de Temple and the Rippers", c: 30 },
+									{ k: "Captura_Place_Solstice", n: "Scène de la Place du Solstice", c: 100 },
 								],
 							},
 						],
 						[
 							{
 								id: "cyte09",
-								nm: "CYTE-09 (Amir — Relations The Hex)",
+								nm: "CYTE-09 (Amir — Relations L'Hexagone)",
 								cl: "arthur",
-								cu: "Réputation The Hex",
+								cu: "Réputation L'Hexagone",
 								pts: [
 									{ n: "BP — Rang 4 (50 000 pts)", c: 50000 },
 									{ n: "Châssis — Rang 2 (20 000 pts)", c: 20000 },
@@ -1825,7 +1825,7 @@
 								id: "reconifex",
 								nm: "RECONIFEX (Amir — Rang 4)",
 								cl: "arthur",
-								cu: "Réputation The Hex",
+								cu: "Réputation L'Hexagone",
 								pts: [
 									{ n: "BP (15 000 pts)", c: 15000 },
 									{ n: "Canon (5 000 pts)", c: 5000 },
@@ -1837,7 +1837,7 @@
 								id: "armes_hex",
 								nm: "AX-52 + VESPER 77",
 								cl: "arthur",
-								cu: "Réputation The Hex",
+								cu: "Réputation L'Hexagone",
 								pts: [
 									{ k: "ax52", n: "AX-52 (R4)", c: 30000 },
 									{ k: "ves_bp", n: "Vesper 77 BP (R3)", c: 15000 },
@@ -1891,15 +1891,15 @@
 						[
 							{
 								id: "capturas_oraxia",
-								nm: "CAPTURAS",
+								nm: "SCÈNES",
 								cl: "carap",
 								cu: "Carapaces Écumeuses",
 								pts: [
-									{ n: "Captura : Arène Octopède", c: 25 },
-									{ n: "Captura : Îlot Nuageux", c: 25 },
-									{ n: "Captura : Atoll Toile Ins.", c: 25 },
-									{ n: "Captura : Débarcadère", c: 25 },
-									{ n: "Captura : Salle du Trône de Duviri", c: 25 },
+									{ k: "Captura___Ar_ne_Octop_de", n: "Scène Arène Octopède", c: 25 },
+									{ k: "Captura____lot_Nuageux", n: "Scène Îlot Nuageux de la Toile Insulaire", c: 25 },
+									{ k: "Captura___Atoll_Toile_Ins_", n: "Scène Atoll de la Toile Insulaire", c: 25 },
+									{ k: "Captura___D_barcad_re", n: "Scène Débarcadère de l'Érudit", c: 25 },
+									{ k: "Captura___Salle_du_Tr_ne_de_Duviri", n: "Scène de la Salle du Trône de Duviri", c: 25 },
 								],
 							},
 						],
@@ -1956,16 +1956,16 @@
 							},
 							{
 								id: "capturas_nokko",
-								nm: "CAPTURAS + DÉCOS (Fergolyte)",
+								nm: "SCÈNES + DÉCOS (Fergolyte)",
 								cl: "fergol",
 								cu: "Fergolytes des Souterrains",
 								pts: [
-									{ n: "Eph. Rizoma", c: 150 },
-									{ n: "Captura : Base avancée des Souterrains", c: 60 },
-									{ n: "Captura : Grotte des Souterrains", c: 60 },
-									{ n: "Captura : Souterrains", c: 60 },
-									{ n: "Captura : Laboratoire", c: 60 },
-									{ n: "Captura : Centre de Traitement...", c: 60 },
+									{ k: "Eph__Rizoma", n: "Ephemera Rizoma", c: 150 },
+									{ k: "Captura___Base_avanc_e_des_Souterrains", n: "Scène Base Avancée des Souterrains", c: 60 },
+									{ k: "Captura___Grotte_des_Souterrains", n: "Scène Grotte des Souterrains", c: 60 },
+									{ k: "Captura___Souterrains", n: "Scène Souterrains", c: 60 },
+									{ k: "Captura___Laboratoire", n: "Scène Laboratoire des Souterrains", c: 60 },
+									{ k: "Captura___Centre_de_Traitement___", n: "Scène Centre de Traitement des Nutriments des Souterrains", c: 60 },
 									{ n: "Décalque : Shoom", c: 25 },
 									{ n: "Décalque : Symbiose", c: 25 },
 									{ n: "Décalque : Racines & Fruits", c: 25 },
@@ -2040,18 +2040,18 @@
 						[
 							{
 								id: "capturas_old_peace",
-								nm: "CAPTURAS",
+								nm: "SCÈNES",
 								cl: "maphica",
 								cu: "Maphica / Perita Rebellion",
 								pts: [
-									{ n: "Captura : Canon Makvos", c: 100 },
-									{ n: "Captura : Belvédère de Boro", c: 100 },
-									{ n: "Captura : Semoir de Monde", c: 100 },
-									{ n: "Captura : Fort Tennadis", c: 100 },
-									{ n: "Captura : Manisfestation de Perita", c: 100 },
-									{ n: "Captura : Chambre de Lyon", c: 100 },
-									{ n: "Captura : Chambre de Marie", c: 100 },
-									{ n: "Simulacre - Arène de L'Oubli…", c: 150 },
+									{ k: "Captura___Canon_Makvos", n: "Scène du Canon Makvos", c: 100 },
+									{ k: "Captura___Belv_d_re_de_Boro", n: "Scène du Belvédère de Boro", c: 100 },
+									{ k: "Captura___Semoir_de_Monde", n: "Scène du Semoir de Monde", c: 100 },
+									{ k: "Captura___Fort_Tennadis", n: "Scène du Fort Tennadis", c: 100 },
+									{ k: "Captura___Manisfestation_de_Perita", n: "Scène de la Manifestation de Perita", c: 100 },
+									{ k: "Captura___Chambre_de_Lyon", n: "Scène de la Chambre de Lyon", c: 100 },
+									{ k: "Captura___Chambre_de_Marie", n: "Scène de la Chambre de Marie", c: 100 },
+									{ k: "Simulacre___Ar_ne_de_L_Oubli_", n: "Simulacre, Arène de l'Oubli de Roathe", c: 150 },
 								],
 							},
 						],
@@ -2066,7 +2066,7 @@
 									{ n: "Surcharge Principale", c: 5, qty: 21 },
 									{ n: "Arcane Expertise", c: 5, qty: 21 },
 									{ n: "Arcane Persistance", c: 5, qty: 21 },
-									{ n: "Enthousiame de Mêlée", c: 5, qty: 21 },
+									{ k: "Enthousiame_de_M_l_e", n: "Enthousiasme de Mêlée", c: 5, qty: 21 },
 									{ n: "Arcane Contournement", c: 5, qty: 21 },
 									{ n: "Irradiation - Secondaire", c: 5, qty: 21 },
 									{ n: "Arcane Concentration", c: 5, qty: 21 },
@@ -2776,9 +2776,9 @@
 								cu: "Localisateurs des Honneurs d'Arbitrage",
 								pts: [
 									{ k: "bp", n: "Schéma principal", t: "35 000 cr", d: "Marché" },
-									{ k: "neuro", n: "Neuro", t: "25", d: "Localisateur, 25 Essences de Vitus" },
-									{ k: "chassis", n: "Châssis", t: "25", d: "Localisateur, 25 Essences de Vitus" },
-									{ k: "systeme", n: "Système", t: "25", d: "Localisateur, 25 Essences de Vitus" },
+									{ k: "neuro", n: "Neuro", t: "25", d: "Localisateur, 25 Essences Vitus" },
+									{ k: "chassis", n: "Châssis", t: "25", d: "Localisateur, 25 Essences Vitus" },
+									{ k: "systeme", n: "Système", t: "25", d: "Localisateur, 25 Essences Vitus" },
 								],
 							},
 						],
@@ -2926,7 +2926,7 @@
 							{
 								id: "pl_atlas",
 								nm: "Atlas",
-								cu: "Golem de Jordas",
+								cu: "Golem Jordas",
 								pts: [
 									{ k: "bp", n: "Schéma principal", t: "Quête", d: "Quête Le Précepte de Jordas" },
 									{ k: "neuro", n: "Neuro", t: "38,7 %" },
@@ -3076,18 +3076,18 @@
 								nm: "Baruuk",
 								cu: "Réputation Vox Solaris",
 								pts: [
-									{ k: "bp", n: "Schéma principal", t: "5 000 rép.", d: "Petit Canard" },
-									{ k: "neuro", n: "Neuro", t: "5 000 rép.", d: "Petit Canard" },
-									{ k: "chassis", n: "Châssis", t: "5 000 rép.", d: "Petit Canard" },
-									{ k: "systeme", n: "Système", t: "5 000 rép.", d: "Petit Canard" },
+									{ k: "bp", n: "Schéma principal", t: "5 000 rép.", d: "Little Duck" },
+									{ k: "neuro", n: "Neuro", t: "5 000 rép.", d: "Little Duck" },
+									{ k: "chassis", n: "Châssis", t: "5 000 rép.", d: "Little Duck" },
+									{ k: "systeme", n: "Système", t: "5 000 rép.", d: "Little Duck" },
 								],
 							},
 							{
 								id: "pl_hildryn",
 								nm: "Hildryn",
-								cu: "Orbe Exploiteur",
+								cu: "Orbis Exploiteur",
 								pts: [
-									{ k: "bp", n: "Schéma principal", t: "5 000 rép.", d: "Petit Canard" },
+									{ k: "bp", n: "Schéma principal", t: "5 000 rép.", d: "Little Duck" },
 									{ k: "neuro", n: "Neuro", t: "38,7 %" },
 									{ k: "chassis", n: "Châssis", t: "38,7 %" },
 									{ k: "systeme", n: "Système", t: "22,6 %" },
@@ -3127,7 +3127,7 @@
 							{
 								id: "pl_khora",
 								nm: "Khora",
-								cu: "Sanctuary Onslaught rotation C",
+								cu: "Assaut du Sanctuaire rotation C",
 								pts: [
 									{ k: "bp", n: "Schéma principal", t: "35 000 cr", d: "Marché" },
 									{ k: "neuro", n: "Neuro", t: "9,1 %" },
@@ -3483,12 +3483,12 @@
 				Radiation: "#ffcc44",
 			};
 			const KW = [
-				{ id: "ayanga", nm: "Ayanga Kuva", tp: "Archgun" },
+				{ id: "ayanga", nm: "Ayanga Kuva", tp: "Arch-Fusil" },
 				{ id: "brakk", nm: "Brakk Kuva", tp: "Pistolet" },
 				{ id: "bramma", nm: "Bramma Kuva", tp: "Arc" },
-				{ id: "chakkurr", nm: "Chakkurr Kuva", tp: "Fusil" },
+				{ id: "chakkurr", nm: "Chakkhurr Kuva", tp: "Fusil" },
 				{ id: "drakgoon", nm: "Drakgoon Kuva", tp: "Fusil à pompe" },
-				{ id: "grattler", nm: "Grattler Kuva", tp: "Archgun" },
+				{ id: "grattler", nm: "Grattler Kuva", tp: "Arch-Fusil" },
 				{ id: "hek", nm: "Hek Kuva", tp: "Fusil à pompe" },
 				{ id: "hind", nm: "Hind Kuva", tp: "Fusil" },
 				{ id: "karak", nm: "Karak Kuva", tp: "Fusil" },
@@ -3497,7 +3497,7 @@
 				{ id: "nukor", nm: "Nukor Kuva", tp: "Secondaire" },
 				{ id: "ogris", nm: "Ogris Kuva", tp: "Lanceur" },
 				{ id: "quartakk", nm: "Quartakk Kuva", tp: "Fusil" },
-				{ id: "scie_goule", nm: "Scie De Goule Kuva", tp: "Mêlée" },
+				{ id: "scie_goule", nm: "Scie de Goule Kuva", tp: "Mêlée" },
 				{ id: "seer", nm: "Seer Kuva", tp: "Pistolet" },
 				{ id: "shildeg", nm: "Shildeg Kuva", tp: "Marteau" },
 				{ id: "sobek", nm: "Sobek Kuva", tp: "Fusil à pompe" },
@@ -3528,10 +3528,10 @@
 				{ id: "tetra", nm: "Tetra Principe", tp: "Fusil" },
 			];
 			const CW = [
-				{ id: "bassocyst", nm: "Bassocyst Coda", tp: "Fusil à pompe" },
+				{ id: "bassocyst", nm: "Bassocyste Coda", tp: "Fusil à pompe" },
 				{ id: "bubonico", nm: "Bubonico Coda", tp: "Fusil pompe/Rafale" },
-				{ id: "catabolyst", nm: "Catabolyst Coda", tp: "Pistolet/Grenade" },
-				{ id: "caustacyst", nm: "Caustacyst Coda", tp: "Faux" },
+				{ id: "catabolyst", nm: "Catabolyste Coda", tp: "Pistolet/Grenade" },
+				{ id: "caustacyst", nm: "Caustacyste Coda", tp: "Faux" },
 				{
 					id: "double_torx",
 					nm: "Double Torxica Coda",
@@ -3541,7 +3541,7 @@
 				{ id: "hirudo", nm: "Hirudo Coda", tp: "Corps à corps" },
 				{ id: "mire", nm: "Mire Coda", tp: "Épée" },
 				{ id: "motovore", nm: "Motovore Coda", tp: "Marteau" },
-				{ id: "pathocyst", nm: "Pathocyst Coda", tp: "Glaive" },
+				{ id: "pathocyst", nm: "Pathocyste Coda", tp: "Glaive" },
 				{ id: "pox", nm: "Pox Coda", tp: "Secondaire" },
 				{ id: "sporothrix", nm: "Sporothrix Coda", tp: "Fusil sniper" },
 				{ id: "synapse", nm: "Synapse Coda", tp: "Fusil continu" },
@@ -4201,9 +4201,9 @@
 				{ cat: "Divers", k: "Sticker_Master", nm: "Maître Pix", pos: "Préfixe", cond: "Collecter toutes les Puces Pix" },
 				{ cat: "Divers", k: "Tenens", nm: "Lieutenant", pos: "Préfixe", cond: "Compléter le défi Tenens IX Sporoi" },
 				{ cat: "Événements", k: "Particules_Volatiles", nm: "Particule Volatile", pos: "Préfixe", cond: "100 Particules Volatiles (Op. Ombre de Jade : Constellations)" },
-				{ cat: "Événements", k: "De_La_Valeur_Dor_e", nm: "de la Valeur Dorée", pos: "Suffixe", cond: "80 Marks of Valiance (Op. Sang de Perita)" },
+				{ cat: "Événements", k: "De_La_Valeur_Dor_e", nm: "de la Valeur Dorée", pos: "Suffixe", cond: "80 Marques de Bravoure (Op. Sang de Perita)" },
 				{ cat: "Événements", k: "Gardien_des_Ombres", nm: "Gardien des Ombres", pos: "Préfixe", cond: "200 Nightmare Tatters (Op. Atramentum)" },
-				{ cat: "Événements", k: "Sur_Cette_Plage_d_Une_Terre", nm: "Sur cette plage d'une Terre", pos: "Suffixe", cond: "300 Perles de Nakak (Dog Day 2026)" },
+				{ cat: "Événements", k: "Sur_Cette_Plage_d_Une_Terre", nm: "Sur cette plage d'une Terre", pos: "Suffixe", cond: "300 Perles de Nakak (Bataille d'Eau 2026)" },
 				{ cat: "Hunhow", k: "Tout_En_Unit_", nm: "Tout en unité", pos: "Suffixe", cond: "Constellations — 10 Talent Émeraude + 10 Talents Écarlate" },
 				{ cat: "Hunhow", k: "Ange_De_La_Scorie", nm: "Conquérant de la Scorie", pos: "Suffixe", cond: "Constellations — 50 000 Titane" },
 				{ cat: "Hunhow", k: "Gardien_Des_Secrets", nm: "Gardien des Secrets", pos: "Suffixe", cond: "Constellations — 50 Voca Hurleur" },
@@ -4228,7 +4228,7 @@
 				{ cat: "Jalons de Compte", k: "Disciple", nm: "Disciple", pos: "Préfixe", cond: "Atteindre Rang de Maîtrise 7" },
 				{ cat: "Jalons de Compte", k: "Dragon", nm: "Dragon", pos: "Préfixe", cond: "Atteindre Rang de Maîtrise 22" },
 				{ cat: "Jalons de Compte", k: "Initi_", nm: "Initié", pos: "Préfixe", cond: "Atteindre Rang de Maîtrise 1" },
-				{ cat: "Jalons de Compte", k: "Insign", nm: "Enseigne", pos: "Préfixe", cond: "Acheter le Pack Insign" },
+				{ cat: "Jalons de Compte", k: "Insign", nm: "Enseigne", pos: "Préfixe", cond: "Acheter le Pack Enseigne" },
 				{ cat: "Jalons de Compte", k: "Ma_tre", nm: "Maître", pos: "Préfixe", cond: "Atteindre Rang de Maîtrise 28" },
 				{ cat: "Jalons de Compte", k: "Ma_tre_V_ritable", nm: "Maître Véritable", pos: "Préfixe", cond: "Atteindre Rang de Maîtrise 30" },
 				{ cat: "Jalons de Compte", k: "Novice", nm: "Novice", pos: "Préfixe", cond: "Atteindre Rang de Maîtrise 4" },
@@ -4239,25 +4239,25 @@
 				{ cat: "Quêtes et Missions", k: "Au_Quart_de_Tour", nm: "Au quart de tour", pos: "Suffixe", cond: "Voler 20 Navettes Anarches" },
 				{ cat: "Quêtes et Missions", k: "Brouilleur", nm: "Brouilleur", pos: "Préfixe", cond: "Détruire 50 relais de communication" },
 				{ cat: "Quêtes et Missions", k: "Champion_de_Marie", nm: "Champion de Marie", pos: "Suffixe", cond: "Défendre Marie dans la Descendia 3 fois" },
-				{ cat: "Quêtes et Missions", k: "Clem", nm: "Clem", pos: "Suffixe", cond: "Compléter 'A Man of Few Words'" },
+				{ cat: "Quêtes et Missions", k: "Clem", nm: "Clem", pos: "Suffixe", cond: "Compléter 'Un Homme Peu Bavard'" },
 				{ cat: "Quêtes et Missions", k: "Divine_Comedian", nm: "Divin Comédien", pos: "Suffixe", cond: "Compléter les 21 étages en tant que Dante" },
 				{ cat: "Quêtes et Missions", k: "Double_Probl_me", nm: "Double Problème", pos: "Suffixe", cond: "Compléter les 21 étages en tant qu'Uriel" },
 				{ cat: "Quêtes et Missions", k: "Facilis_Descensus_Averno", nm: "Facilis Descensus Averno", pos: "Préfixe", cond: "21 étages, Route de l'Acier, solo, sans mourir" },
-				{ cat: "Quêtes et Missions", k: "Fragmented", nm: "En morceaux", pos: "Préfixe", cond: "Collecter les 6 Glyphes d'Accolade de The Fragmented One" },
+				{ cat: "Quêtes et Missions", k: "Fragmented", nm: "En morceaux", pos: "Préfixe", cond: "Collecter les 6 Glyphes Insigne du Fragmenté" },
 				{ cat: "Quêtes et Missions", k: "L_Ami_des_Sentients", nm: "L'Ami des Sentients", pos: "Suffixe", cond: "Livrer 100 noyaux d'énergie aux Typholysts" },
-				{ cat: "Quêtes et Missions", k: "Le_Champion_de_Lotus", nm: "Le Champion du Lotus", pos: "Suffixe", cond: "Compléter 'The Lotus Eaters'" },
-				{ cat: "Quêtes et Missions", k: "Le_Grand___Terrible", nm: "Le Grand & Terrible", pos: "Suffixe", cond: "Compléter 'Jade Shadows'" },
+				{ cat: "Quêtes et Missions", k: "Le_Champion_de_Lotus", nm: "Le Champion du Lotus", pos: "Suffixe", cond: "Compléter 'Les Dévoreurs de Lotus'" },
+				{ cat: "Quêtes et Missions", k: "Le_Grand___Terrible", nm: "Le Grand & Terrible", pos: "Suffixe", cond: "Compléter 'Les Ombres de Jade'" },
 				{ cat: "Quêtes et Missions", k: "Le_Voyageur", nm: "Le Voyageur", pos: "Suffixe", cond: "Compléter 'La Nouvelle Guerre'" },
 				{ cat: "Quêtes et Missions", k: "L_Elu_de_Margulis", nm: "L'Élu de Margulis", pos: "Suffixe", cond: "Compléter 'L'Ancienne Paix'" },
 				{ cat: "Quêtes et Missions", k: "L_Exorciste", nm: "L'Exorciste", pos: "Suffixe", cond: "Vaincre Roathe dans la Descendia 21 fois" },
 				{ cat: "Quêtes et Missions", k: "Lib_r__par_la_Peinture", nm: "Libéré par la peinture", pos: "Suffixe", cond: "Compléter Follie's Hunt une fois" },
 				{ cat: "Quêtes et Missions", k: "L_Ombre_d_Harrow", nm: "L'Ombre d'Harrow", pos: "Suffixe", cond: "Compléter les 21 étages en tant que Harrow" },
 				{ cat: "Quêtes et Missions", k: "L_Ombromane", nm: "L'Ombromane", pos: "Préfixe", cond: "Compléter Follie's Hunt dix fois" },
-				{ cat: "Quêtes et Missions", k: "Ma_Lumi_re_T_Accompagne", nm: "Ma lumière t'accompagne", pos: "Préfixe", cond: "Vaincre The Guilty" },
+				{ cat: "Quêtes et Missions", k: "Ma_Lumi_re_T_Accompagne", nm: "Ma lumière t'accompagne", pos: "Préfixe", cond: "Vaincre les Coupables" },
 				{ cat: "Quêtes et Missions", k: "Minesweeper", nm: "Chasseur de Mines", pos: "Préfixe", cond: "Localiser et désamorcer 81 mines" },
 				{ cat: "Quêtes et Missions", k: "Pas_de_Deux", nm: "Pas de Deux", pos: "Suffixe", cond: "Compléter les 21 étages en tant que Wisp" },
 				{ cat: "Quêtes et Missions", k: "Sauveur_de_Lyon", nm: "Sauveur de Lyon", pos: "Suffixe", cond: "Défendre Lyon dans la Descendia 3 fois" },
-				{ cat: "Quêtes et Missions", k: "Savior_of_Perita", nm: "Libérateur de Perita", pos: "Suffixe", cond: "Collecter les 6 Glyphes d'Accolade de The Guilty" },
+				{ cat: "Quêtes et Missions", k: "Savior_of_Perita", nm: "Libérateur de Perita", pos: "Suffixe", cond: "Collecter les 6 Glyphes Insigne des Coupables" },
 				{ cat: "Quêtes et Missions", k: "Sous_les_Tirs_Alli_s", nm: "Sous les Tirs Alliés", pos: "Suffixe", cond: "Vaincre un Hunhullus 5 fois" },
 				{ cat: "Quêtes et Missions", k: "The_Mechanic", nm: "Le Mécanicien", pos: "Suffixe", cond: "Collecter les 6 Glyphes d'Accolade de H-09 Apex" },
 				{ cat: "Quêtes et Missions", k: "The_Void_Called_to_Me", nm: "Le Néant m'appelle", pos: "Préfixe", cond: "Collecter les 6 Glyphes - Janus Captain Vor" },
@@ -4359,7 +4359,7 @@
 				{ cat: "Tau", k: "mayhem", nm: "Thorn in Hunra's Side", pos: "Suffixe", cond: "Infliger 1 000 000 de Jetons de dégâts en Mayhem" },
 				{ cat: "Tau", k: "favori_larynde", nm: "View from the Top", pos: "Suffixe", cond: "Devenir le favori de Larynde" },
 				{ cat: "Événements", k: "ailes_glace", nm: "Ailes de Glace", pos: "Suffixe", cond: "500 Kuva Entropique (Céphalon Mélica)" },
-				{ cat: "Événements", k: "destructeur_lune", nm: "Le Destructeur de Lune", pos: "Suffixe", cond: "175 Chair de Lune (Epoch Operation)" },
+				{ cat: "Événements", k: "destructeur_lune", nm: "Le Destructeur de Lune", pos: "Suffixe", cond: "175 Chair de Lune (Opération d'Époque)" },
 				{ cat: "Divers", k: "sept_crimes", nm: "Les Sept Crimes", pos: "Préfixe", cond: "Acquérir Kullervo Prime" },
 				{ cat: "Divers", k: "propre_destin", nm: "Forgez votre propre destin", pos: "Préfixe", cond: "Offres Exotiques de Little Duck" },
 				{ cat: "Roathe", k: "clairon", nm: "Clairon de l'espoir", pos: "Préfixe", cond: "10 Systèmes Gyromag" },
@@ -4371,11 +4371,11 @@
 				{ cat: "Roathe", k: "NovaTitle", nm: "Tout est relatif", pos: "Suffixe", cond: "250 Poussières Temporelles" },
 				{ cat: "Roathe", k: "NyxTitle", nm: "Maître des Esprits", pos: "Suffixe", cond: "250 Tiametrite" },
 				{ cat: "Roathe", k: "TrinityTitle", nm: "Docteur", pos: "Préfixe", cond: "500 Kits d'Escouade - Santé (Grand)" },
-				{ cat: "Quêtes et Missions", k: "JadeShadows2", nm: "Tel père, tels fils", pos: "Suffixe", cond: "Compléter 'Jade Shadows: Constellations'" },
+				{ cat: "Quêtes et Missions", k: "JadeShadows2", nm: "Tel père, tels fils", pos: "Suffixe", cond: "Compléter 'Les Ombres de Jade : Constellations'" },
 				{ cat: "Quêtes et Missions", k: "DuviriKingQuestTitle", nm: "Roi de Duviri", pos: "Suffixe", cond: "Compléter 'Le Paradoxe de Duviri'" },
 				{ cat: "Quêtes et Missions", k: "DuviriQueenQuestTitle", nm: "Reine de Duviri", pos: "Suffixe", cond: "Compléter 'Le Paradoxe de Duviri'" },
-				{ cat: "Quêtes et Missions", k: "TheHexComplete", nm: "Marty  McFlea", pos: "Préfixe", cond: "Compléter 'The Hex'" },
-				{ cat: "Quêtes et Missions", k: "TheHexFinale", nm: "Soirée Pizza pour", pos: "Préfixe", cond: "Compléter 'The Hex Finale'" },
+				{ cat: "Quêtes et Missions", k: "TheHexComplete", nm: "Marty  McFlea", pos: "Préfixe", cond: "Compléter 'L'Hexagone'" },
+				{ cat: "Quêtes et Missions", k: "TheHexFinale", nm: "Soirée Pizza pour", pos: "Préfixe", cond: "Compléter 'Épisode final'" },
 				{ cat: "Quêtes et Missions", k: "CompleteEDAMaxTitle", nm: "Chercheur d'Arcanes", pos: "Suffixe", cond: "Archimédée Profonde Élite avec le maximum de points de Recherche" },
 				{ cat: "Quêtes et Missions", k: "CompleteETAMaxTitle", nm: "Enquêteur Temporel", pos: "Suffixe", cond: "Archimédée Temporelle Élite avec le maximum de points de Recherche" },
 				{ cat: "Quêtes et Missions", k: "KillPhorid", nm: "Médecin de Peste", pos: "Suffixe", cond: "Vaincre Phorid et rejoindre l'extraction" },
@@ -5545,7 +5545,7 @@
 			["perso", "Ajoutées par vous", ""],
 		];
 		const srcVault = (it) => (it.custom ? "perso" : it.src || "legende");
-		const VAULTS = { vault: "Vault Prime, Warframes", varmes: "Vault Prime, armes", vcomp: "Vault Prime, compagnons, Archwing et archguns" };
+		const VAULTS = { vault: "Vault Prime, Warframes", varmes: "Vault Prime, armes", vcomp: "Vault Prime, compagnons, Archwing et arch-fusils" };
 		function carteVault(it) {
 			const n = vaultDone(it);
 			return `<div class="pa-item${n === it.parts.length ? " fini" : ""}"><div class="pa-item-nm">${att(it.nm)} <small>${n}/${it.parts.length}</small>${it.custom ? `<button type="button" class="num-btn" style="float:right" aria-label="Supprimer ${att(it.nm)}" onclick="removeVault('${it.id}')">✕</button>` : ""}${it.date ? `<small style="display:block">Au Vault depuis ${moisAn(it.date)}</small>` : ""}</div>${it.parts
@@ -5768,7 +5768,7 @@
 				{ id: "ep_9", nm: "Sumdali Khadati", cost: 250 },
 				{ id: "ep_10", nm: "Syandana Dhampyre", cost: 500 },
 				{ id: "ep_11", nm: "Sceau Vers Tau", cost: 100 },
-				{ id: "ep_12", nm: "Badge d'Avatar De L'Opération d'Epoque", cost: 100 },
+				{ id: "ep_12", nm: "Badge d'Avatar de l'Opération d'Époque", cost: 100 },
 				{ id: "ep_13", nm: "Jambières Naktavyre", cost: 75 },
 				{ id: "ep_14", nm: "Épaulières Naktavyre", cost: 75 },
 				{ id: "ep_15", nm: "Plastron Naktavyre", cost: 75 },
@@ -5886,9 +5886,9 @@
 				{ id: "jd_36", nm: "Fragment d'Archonte Azur",      cost: 100 },
 				{ id: "jd_37", nm: "Fragment d'Archonte Ambre",     cost: 100 },
 				// [EVT-04]
-				{ id: "jd_38", nm: "Éphéméra Aspirus",              cost: 40  },
-				{ id: "jd_39", nm: "Éphéméra Aspirus Emergent",     cost: 40  },
-				{ id: "jd_40", nm: "Éphéméra Aspirus Apex",         cost: 40  },
+				{ id: "jd_38", nm: "Ephemera Aspirus",              cost: 40  },
+				{ id: "jd_39", nm: "Ephemera Aspirus Émergent",     cost: 40  },
+				{ id: "jd_40", nm: "Ephemera Aspirus Apex",         cost: 40  },
 				// [EVT-05]
 				{ id: "jd_41", nm: "Honoria Particule Volatile",    cost: 100 },
 				{ id: "jd_42", nm: "Décoration Promesse de Jade",   cost: 40  },
@@ -6142,9 +6142,9 @@
 			// [EVT-32]
 			const EV_LISTES = [
 				{ id:'tb', title:'Tennobaum', sub:'Noël, paliers de cadeaux reçus par messagerie', col:'#44ff88', unit:'', items:EV_TB, pfx:'ev__tb_' },
-				{ id:'ep', title:'Epoch Operation', sub:'Octobre et novembre 2026', col:'#ff1654', cLabel:'Chair de Lune possédées', cKey:'ev__ep_curr', unit:'Chair de Lune', items:EV_EP, pfx:'ev__ep_' },
+				{ id:'ep', title:'Opération d\'Époque', sub:'Octobre et novembre 2026', col:'#ff1654', cLabel:'Chair de Lune possédées', cKey:'ev__ep_curr', unit:'Chair de Lune', items:EV_EP, pfx:'ev__ep_' },
 				{ id:'nb', title:'Nuits de Naberus', sub:'Halloween', col:'#ff8844', cLabel:'Bonbons Naberus possédés', cKey:'ev__nb_curr', unit:'bonbons', items:EV_NB, pfx:'ev__nb_' },
-				{ id:'dd', title:'Dog Days', sub:'Été', col:'#44ffff', cLabel:'Perles Nakak possédées', cKey:'ev__dd_curr', unit:'perles', items:EV_DD, pfx:'ev__dd_' },
+				{ id:'dd', title:'Bataille d\'Eau', sub:'Été', col:'#44ffff', cLabel:'Perles Nakak possédées', cKey:'ev__dd_curr', unit:'perles', items:EV_DD, pfx:'ev__dd_' },
 				{ id:'cd', title:'Fléau Céleste', sub:'Provisions d\'Opération', col:'#ffaa44', cLabel:'Réputation d\'Opération possédée', cKey:'ev__cd_curr', unit:'rép.', items:EV_CD, pfx:'ev__cd_' },
 				{ id:'at', title:'Opération Atramentum', sub:'Mars 2026', col:'#8844ff', cLabel:'Lambeaux de Cauchemars possédés', cKey:'ev__at_curr', unit:'lambeaux', items:EV_AT, pfx:'ev__at_' },
 			];
@@ -6518,7 +6518,7 @@
 						{ id: "primed_sniper_ammo", nm: "Mutation de Fusil de Sniper Accrue", d: 400, c: 140000 },
 						{ id: "primed_point_blank", nm: "À Bout Portant Accru", d: 300, c: 110000 },
 						{ id: "primed_pressure_point", nm: "Point de Pression Accru", d: 385, c: 300000 },
-						{ id: "primed_quickdraw", nm: "Dégaine accrue", d: 375, c: 120000 },
+						{ id: "primed_quickdraw", nm: "Dégaine Accrue", d: 375, c: 120000 },
 						{ id: "primed_ravage", nm: "Ravage Accru", d: 280, c: 100000 },
 						{ id: "primed_regen", nm: "Régénération Accrue", d: 300, c: 220000 },
 						{ id: "primed_reach", nm: "Atteinte Accrue", d: 300, c: 220000 },
@@ -6560,7 +6560,7 @@
 						{ id: "scattering_inferno", nm: "Brasier Dispersant", d: 300, c: 150000 },
 						{ id: "scorch", nm: "Calcination", d: 300, c: 150000 },
 						{ id: "shell_shock", nm: "Commotion", d: 300, c: 150000 },
-						{ id: "split_flights", nm: "Salves divisées", d: 300, c: 200000 },
+						{ id: "split_flights", nm: "Salves Divisées", d: 300, c: 200000 },
 						{ id: "sweeping_serration", nm: "Dentelure Balayante", d: 375, c: 150000 },
 						{ id: "tempo_royale", nm: "Tempo Royal", d: 385, c: 175000 },
 						{ id: "thermite_rounds", nm: "Balles de Thermite", d: 300, c: 150000 },
@@ -6586,7 +6586,6 @@
 					items: [
 						{ id: "prisma_gorgon", nm: "Gorgon Prisma", d: 600, c: 50000 },
 						{ id: "prisma_grakata", nm: "Grakata Prisma", d: 610, c: 100000 },
-						{ id: "prisma_quanta", nm: "Prisma Quanta", d: 450, c: 250000 },
 						{ id: "prisma_skana", nm: "Skana Prisma", d: 510, c: 175000 },
 						{ id: "prisma_tetra", nm: "Tetra Prisma", d: 400, c: 50000 },
 						{ id: "prisma_angstrum", nm: "Angstrum Prisma", d: 475, c: 210000 },
@@ -6623,10 +6622,10 @@
 					col: "#cc44ff",
 					items: [
 						{ id: "eos_chest", nm: "Plastron Eos Prime", d: 125, c: 75000 },
-						{ id: "eos_spauld", nm: "Épaulière Eos Prime Gauche", d: 50, c: 75000 },
-						{ id: "right_eos_prime_shoulder_plates", nm: "Épaulière Eos Prime Droite", d: 50, c: 75000 },
-						{ id: "eos_boots", nm: "Éperon Eos Prime Gauche", d: 65, c: 50000 },
-						{ id: "right_eos_prime_spurs", nm: "Éperon Eos Prime Droit", d: 65, c: 50000 },
+						{ id: "eos_spauld", nm: "Épaulière Eos Prime gauche", d: 50, c: 75000 },
+						{ id: "right_eos_prime_shoulder_plates", nm: "Épaulière Eos Prime droite", d: 50, c: 75000 },
+						{ id: "eos_boots", nm: "Éperon Eos Prime gauche", d: 65, c: 50000 },
+						{ id: "right_eos_prime_spurs", nm: "Éperon Eos Prime droit", d: 65, c: 50000 },
 						{ id: "prisma_edo_chest_plate", nm: "Plastron Edo Prisma", d: 225, c: 250000 },
 						{ id: "left_prisma_edo_shoulder_plates", nm: "Épaulière Edo Prisma gauche", d: 100, c: 55000 },
 						{ id: "right_prisma_edo_shoulder_plates", nm: "Épaulière Edo Prisma droite", d: 100, c: 55000 },
@@ -6641,11 +6640,11 @@
 						{ id: "prisma_avia_shoulder_plate", nm: "Épaulières Avia Prisma", d: 300, c: 200000 },
 						{ id: "prisma_avia_ankle_plate", nm: "Éperons Avia Prisma", d: 225, c: 175000 },
 						{ id: "prisma_latron_chest_plate", nm: "Plastron Latron Prisma", d: 275, c: 200000 },
-						{ id: "prisma_latron_shoulder_plate_left", nm: "Épaulière Latron Prisma (gauche)", d: 325, c: 220000 },
+						{ id: "prisma_latron_shoulder_plate_left", nm: "Épaulière Latron Prisma gauche", d: 325, c: 220000 },
 						{ id: "prisma_latron_leg_plate", nm: "Jambières Latron Prisma", d: 300, c: 175000 },
 						{ id: "prisma_naberus", nm: "Naberus Prisma", d: 220, c: 140000 },
 						{ id: "elixis_latron_chest_plate", nm: "Plastron Latron Elixis", d: 275, c: 200000 },
-						{ id: "elixis_latron_shoulder_plate_left", nm: "Épaulière Latron Elixis (gauche)", d: 325, c: 220000 },
+						{ id: "elixis_latron_shoulder_plate_left", nm: "Épaulière Latron Elixis gauche", d: 325, c: 220000 },
 						{ id: "elixis_latron_leg_plate", nm: "Jambières Latron Elixis", d: 300, c: 175000 },
 						{ id: "ki_teer_chest_plate", nm: "Plastron Ki'Teer", d: 150, c: 250000 },
 						{ id: "ki_teer_shoulder_plates", nm: "Épaulières Ki'Teer", d: 350, c: 110000 },
@@ -6695,7 +6694,7 @@
 				// [BAR-10]
 				{
 					id: "deco",
-					label: "Éphémères, badges et sceaux",
+					label: "Ephemeras, badges et sceaux",
 					col: "#44ff88",
 					items: [
 						{ id: "ki_teer_ephemera", nm: "Ephemera Ki'Teer", d: 100, c: 150000 },
@@ -6983,7 +6982,7 @@
 
 				{
 					id: "set4",
-					label: "Set 4, Lex, Magistar, Boltor, Bronco, Dague Céramique",
+					label: "Set 4, Lex, Magistar, Boltor, Bronco, Dague en Céramique",
 					col: "#cc44ff",
 					weeks: "Sem. 4, 12, 20…",
 					weapons: [
@@ -7065,7 +7064,7 @@
 
 						{
 							id: "ceramic_dagger",
-							nm: "Dague Ceramique",
+							nm: "Dague en Céramique",
 							tp: "Dague",
 							p2: [
 								"Gun and Blade (+100 DMG ; Kill arme à feu : +1 Combo initial, ×100)",
@@ -7083,7 +7082,7 @@
 
 				{
 					id: "set5",
-					label: "Set 5, Torid, Doubles Toxocyst, Dual Ichor, Miter, Atomos",
+					label: "Set 5, Torid, Doubles Toxocystes, Doubles Ichors, Miter, Atomos",
 					col: "#44ffff",
 					weeks: "Sem. 5, 13, 21…",
 					weapons: [
@@ -7105,7 +7104,7 @@
 						},
 						{
 							id: "dual_toxocyst",
-							nm: "Doubles Toxocyst",
+							nm: "Doubles Toxocystes",
 							tp: "Pistolets toxiques",
 							p2: [
 								"Règne du Carnage (+60 DMG ; +33% DMG direct par type de Statut)",
@@ -7124,7 +7123,7 @@
 						},
 						{
 							id: "dual_ichor",
-							nm: "Dual Ichor",
+							nm: "Doubles Ichors",
 							tp: "Doubles haches toxiques",
 							p2: [
 								"Courroux de l'Alchimiste (+90 DMG ; cibles avec Statut : +30 DMG)",
@@ -7648,10 +7647,10 @@
 						'<table style="width:100%;margin-bottom:4px"><thead><tr>' +
 						'<th style="min-width:130px">Arme</th><th>Type</th>' +
 						'<th style="min-width:180px">Évolution</th>' +
-						'<th style="min-width:180px;color:#88dd44">Perk Évo II</th>' +
-						'<th style="min-width:180px;color:#ff8844">Perk Évo III</th>' +
-						'<th style="min-width:180px;color:#7fe08a">Perk Évo IV</th>' +
-						'<th style="min-width:180px;color:#7fd9ff">Perk Évo V</th>' +
+						'<th style="min-width:180px;color:#88dd44">Atout Évo II</th>' +
+						'<th style="min-width:180px;color:#ff8844">Atout Évo III</th>' +
+						'<th style="min-width:180px;color:#7fe08a">Atout Évo IV</th>' +
+						'<th style="min-width:180px;color:#7fd9ff">Atout Évo V</th>' +
 						"</tr></thead><tbody>";
 					set.weapons.forEach((w) => {
 						const evo = +g("inc__" + w.id + "_evo", 0);
